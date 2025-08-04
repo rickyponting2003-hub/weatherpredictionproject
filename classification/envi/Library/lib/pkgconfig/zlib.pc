@@ -1,0 +1,13 @@
+prefix=C:/Users/ponti/Videos/Data-Science/classification/envi/Library
+exec_prefix=C:/Users/ponti/Videos/Data-Science/classification/envi/Library
+libdir=C:/Users/ponti/Videos/Data-Science/classification/envi/Library/lib
+sharedlibdir=C:/Users/ponti/Videos/Data-Science/classification/envi/Library/lib
+includedir=C:/Users/ponti/Videos/Data-Science/classification/envi/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
